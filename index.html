@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con Validación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Registro</h2>
+    <form id="miFormulario">
+        <div class="form-group">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan">
+            <div class="error-msg" id="error-nombre">Solo letras y mínimo 3 caracteres.</div>
+        </div>
+
+        <div class="form-group">
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" placeholder="Ej. Pérez">
+            <div class="error-msg" id="error-apellido">Solo letras y mínimo 3 caracteres.</div>
+        </div>
+
+        <div class="form-group">
+            <label for="dni">DNI:</label>
+            <input type="text" id="dni" name="dni" placeholder="Sin puntos ni espacios">
+            <div class="error-msg" id="error-dni">Debe contener únicamente números.</div>
+        </div>
+
+        <div class="form-group">
+            <label for="color">Color Favorito:</label>
+            <input type="text" id="color" name="color" placeholder="Ej. Azul">
+            <div class="error-msg" id="error-color">Debe tener mínimo 3 caracteres.</div>
+        </div>
+
+        <button type="submit">Enviar</button>
+        <div class="success-msg" id="mensaje-exito">¡Validación exitosa!</div>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
